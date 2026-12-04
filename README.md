@@ -134,13 +134,15 @@ winget install --id Git.Git -e --source winget
 
 :: 2. 下载 xYan Agent
 cd /d "%USERPROFILE%"
-git clone --branch release/0.9.5.1127 --single-branch https://github.com/XiangLiangFB/xYan-Agent-CN.git
+git clone --branch release/0.9.6.1203 --single-branch https://github.com/XiangLiangFB/xYan-Agent-CN.git
 
 :: 3. 启动
 start "" "%USERPROFILE%\xYan-Agent-CN\xYan Agent.exe"
 ```
 
 随后前往 [xiangliangfb.cn](https://xiangliangfb.cn/)注册账号。登录后，告诉 xYan 你希望她完成什么。
+
+本版 Windows 安装器与 SHA-256 校验文件可从 [GitHub Release](https://github.com/XiangLiangFB/xYan-Agent-CN/releases/tag/v0.9.6.1203) 下载。
 
 **更新**时，执行 `git pull`（在 `xYan-Agent-CN` 文件夹内运行）。
 
@@ -177,6 +179,7 @@ xYan Agent 是向量风暴长期研究计划中的第一款产品。我们正在
 
 | 日期 | 版本 | 主要更新 |
 | --- | --- | --- |
+| 2026-12-04 | **v0.9.6.1203** | 加强安装包与运行组件校验，修复更新后启动和窗口显示问题 |
 | 2026-11-17 | **v0.9.5** | 模型更强、价格更低，改进工具执行并优化交互 |
 | 2026-11-07 | v0.9.4 | 打磨界面，改善交互流畅度 |
 | 2026-11-01 | v0.9.3 | 重构核心架构，新增工具能力，调整定价 |
