@@ -20,3 +20,5 @@
 "/xYan Agent.exe" -text
 /xYan[[:space:]]Agent.exe filter=lfs diff=lfs merge=lfs -text
 /resources/runtime/_internal/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v9.0.2.exe filter=lfs diff=lfs merge=lfs -text
+xYan[[:space:]]Agent.exe filter=lfs diff=lfs merge=lfs -text
+resources/runtime/_internal/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v9.0.2.exe filter=lfs diff=lfs merge=lfs -text

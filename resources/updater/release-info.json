@@ -1,8 +1,8 @@
 {
     "schemaVersion":  1,
-    "productVersion":  "0.9.6",
-    "releaseVersion":  "0.9.6.1203",
-    "generatedAt":  "2026-12-03T15:56:55.2128695+00:00",
+    "productVersion":  "0.9.7",
+    "releaseVersion":  "0.9.7.1220",
+    "generatedAt":  "2026-12-20T15:15:46.2979571+00:00",
     "target":  "production",
     "edition":  "cn",
     "defaultLocale":  "zh-CN"
