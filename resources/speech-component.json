@@ -1,10 +1,10 @@
 {
     "schemaVersion":  1,
     "protocolVersion":  1,
-    "id":  "a2805f57dd7acaabd97ad550929c4385fa44a51d47b67f25ffcaa8dcd2175e0a",
-    "url":  "https://xiangliangfb.cn/updates/components/speech/a2805f57dd7acaabd97ad550929c4385fa44a51d47b67f25ffcaa8dcd2175e0a/speech-win-x64.zip",
-    "sha256":  "a2805f57dd7acaabd97ad550929c4385fa44a51d47b67f25ffcaa8dcd2175e0a",
-    "size":  274339046,
+    "id":  "ecccb8b1b87a871c74f1ca64bd5eacb093f716ae4631b6b8268b89ff8f5e936b",
+    "url":  "https://xiangliangfb.cn/updates/components/speech/ecccb8b1b87a871c74f1ca64bd5eacb093f716ae4631b6b8268b89ff8f5e936b/speech-win-x64.zip",
+    "sha256":  "ecccb8b1b87a871c74f1ca64bd5eacb093f716ae4631b6b8268b89ff8f5e936b",
+    "size":  274340330,
     "unpackedSize":  711098239,
-    "executableSha256":  "0d70aa272da4cefe90426591ee2f1ae027a4b6570c60c8563c78c4e51b41a81e"
+    "executableSha256":  "63fc9a3b76eb90a0e3262c3c0b3beed7f1c68b6e4da19f374c528d4328dae7ee"
 }
