@@ -5,6 +5,8 @@
 
 # xYan Agent
 
+**[下载 Windows 版 v0.9.8.1231](https://github.com/XiangLiangFB/xYan-Agent-CN/releases/download/v0.9.8.1231/xYan-Agent-0.9.8.1231-win-x64.exe)**　·　[版本记录](https://github.com/XiangLiangFB/xYan-Agent-CN/releases)　·　[macOS 版](https://github.com/XiangLiangFB/xYan-Agent-CN-macOS)
+
 她记得自己走过的路，理解自己的边界，也能说明为何作出选择。
 
 ---
@@ -124,9 +126,9 @@ flowchart TB
 
 ## 快速上手
 
-**系统要求** Windows 10 22H2 或 Windows 11（x64），以及 Git。**无需**另行安装 Python、Node.js 或编译器，这些组件已随附。
+**系统要求** Windows 10 22H2 或 Windows 11（x64）。直接下载上方安装器即可。使用 Git 克隆时还需安装 Git LFS。**无需**另行安装 Python、Node.js 或编译器，这些组件已随附。
 
-打开**命令提示符**并运行以下命令。
+如需通过 Git 获取本版的完整程序目录，请打开**命令提示符**并运行以下命令。
 
 ```cmd
 :: 1. 安装 Git（含 Git LFS），然后重新打开命令提示符。
@@ -134,7 +136,7 @@ winget install --id Git.Git -e --source winget
 
 :: 2. 下载 xYan Agent
 cd /d "%USERPROFILE%"
-git clone --branch release/0.9.7.1227 --single-branch https://github.com/XiangLiangFB/xYan-Agent-CN.git
+git clone --branch release/0.9.8.1231 --single-branch https://github.com/XiangLiangFB/xYan-Agent-CN.git
 
 :: 3. 启动
 start "" "%USERPROFILE%\xYan-Agent-CN\xYan Agent.exe"
@@ -142,9 +144,9 @@ start "" "%USERPROFILE%\xYan-Agent-CN\xYan Agent.exe"
 
 随后前往 [xiangliangfb.cn](https://xiangliangfb.cn/)注册账号。登录后，告诉 xYan 你希望她完成什么。
 
-本版 Windows 安装器与 SHA-256 校验文件可从 [GitHub Release](https://github.com/XiangLiangFB/xYan-Agent-CN/releases/tag/v0.9.7.1227) 下载。
+本版 Windows 安装器与 SHA-256 校验文件可从 [GitHub Release](https://github.com/XiangLiangFB/xYan-Agent-CN/releases/tag/v0.9.8.1231) 下载。
 
-**更新**时，执行 `git pull`（在 `xYan-Agent-CN` 文件夹内运行）。
+**更新**时，请在 [Releases](https://github.com/XiangLiangFB/xYan-Agent-CN/releases) 下载新版安装器。使用 Git 的用户可切换到新版对应的 `release/` 分支。
 
 > 这是内测版本。首次启动时，Windows SmartScreen 可能会显示警告。请确认这个版本来自本仓库后再继续。
 
@@ -179,6 +181,7 @@ xYan Agent 是向量风暴长期研究计划中的第一款产品。我们正在
 
 | 日期 | 版本 | 主要更新 |
 | --- | --- | --- |
+| 2027-01-01 | **v0.9.8.1231** | 新增内置浏览器、终端、地图与导航，提供 [macOS 版](https://github.com/XiangLiangFB/xYan-Agent-CN-macOS)。 |
 | 2026-12-23 | **v0.9.7.1227** | 优化了底层架构能力，优化了客户端工具能力 |
 | 2026-12-20 | **v0.9.7.1220** | 优化了底层架构能力，优化了客户端工具能力 |
 | 2026-12-04 | **v0.9.6.1203** | 加强安装包与运行组件校验，修复更新后启动和窗口显示问题 |

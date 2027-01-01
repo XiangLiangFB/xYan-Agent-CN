@@ -13,6 +13,13 @@ governed by the Terms of Service and Privacy Policy:
   https://xiangliangfb.cn/page/terms.en.html
   https://xiangliangfb.cn/page/privacy.en.html
 
+The xYan Holo map engine is proprietary software of 深圳市向量风暴科技有限公司. It is
+not part of the Work, is not included in this repository or in the installer,
+and is not licensed under the Apache License. The official client downloads it
+for signed-in users who enable the related feature. Extracting, decompiling,
+modifying or redistributing it without written permission is prohibited, except
+where applicable law does not allow this restriction.
+
 Trademarks
 ----------
 "xYan", "xYan Agent", "小颜", "向量风暴", "Vector Storm", "XiangLiangFB" and the
